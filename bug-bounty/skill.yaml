@@ -1,0 +1,5 @@
+name: "bug-bounty"
+title: "Bug Bounty (Immunefi)"
+description: "Work an Immunefi smart-contract bug bounty end to end: read the program and scope, exclude known issues from audits, review the code for vulnerabilities, prove a bug with a local-fork Foundry PoC, and submit the report. Never tests on mainnet or a public testnet."
+category: "Work and knowledge"
+include_in_prompt: false

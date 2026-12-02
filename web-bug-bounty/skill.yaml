@@ -1,0 +1,5 @@
+name: "web-bug-bounty"
+title: "Web Bug Bounty"
+description: "Work a web bug bounty end to end: map the scope passively, enumerate subdomains and ports, probe live hosts, mine JavaScript, fuzz inputs, and report a confirmed vulnerability with a PoC. Stays in scope and never runs heavy automated traffic against a live site."
+category: "Work and knowledge"
+include_in_prompt: false
