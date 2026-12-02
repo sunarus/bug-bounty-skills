@@ -10,6 +10,15 @@ cp -r bug-bounty web-bug-bounty subdomain-enumeration port-service-discovery sou
 
 Then the skills are discoverable with `muse.skill_search` ("bug bounty", "web bug bounty", "subdomain enumeration", "web3 audit", "bug chaining").
 
+## Prerequisites
+
+The skills work as soon as they are copied into `custom-skills`, but some parts need tools or data that are not in this repo:
+
+- **web-bug-bounty playbooks** — clone [src-hunter](https://github.com/MyuriKanao/src-hunter-skill) to use the playbooks, payloads, and HackerOne cases locally; without it, those sections cannot be followed.
+- **Recon tools** — subfinder, httpx, nuclei, katana, ffuf, nmap, and friends; install them yourself to use the active recon steps.
+- **Foundry** — needed for the local-fork proof of concept in bug-bounty and web3-audit.
+- **Claude Code users** — these SKILL.md files have no frontmatter (Muse format); add name and description metadata yourself.
+
 ## What it covers
 
 ### bug-bounty
