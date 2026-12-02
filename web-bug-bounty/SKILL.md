@@ -60,6 +60,22 @@
 
 - Fuzz directories and file extensions with ffuf and keep only the responses that matter.
 
+## Hunt with playbooks
+
+- When testing a specific vulnerability class, read its playbook first in the src-hunter playbooks at https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/playbooks before sending any payload.
+
+- Start with the highest priority playbooks (unauth-access, rce, file-upload, and path-traversal), then info-disclosure, logic-flaws, arbitrary-x-authz, oauth-saml-jwt, sqli, and ssrf-cache-host.
+
+- Take payloads only from the src-hunter payloader at https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/payloader (by-category and waf-bypass.md), never from memory.
+
+- Cite HackerOne cases only from the src-hunter case files at https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/h1-reports/by-weakness, with the file path, never from memory.
+
+- Use the report template in the src-hunter templates at https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/templates when drafting the report.
+
+- Follow the red lines at the end of each playbook (sample control, own accounts only, no real side effects, no leftover artifacts).
+
+- The skill's MCP server and Claude Code plugin parts do not apply in Muse, so use only the playbooks, the payloads, the cases, and the templates.
+
 ## Prove it and report
 
 - Build the proof of concept from real requests against the live target, with screenshots and the exact steps to reproduce.
@@ -77,6 +93,8 @@
 ## Status
 
 - The method in this skill comes from `https://github.com/Maniesh-Neupane/Bug-Bounty-Methodology`, cloned on 2 December 2026.
+
+- The playbooks and payloads in this skill come from `https://github.com/MyuriKanao/src-hunter-skill`, cloned on 2 December 2026.
 
 - None of the recon tools named here (subfinder, amass, nuclei, ffuf, katana, httpx, naabu, nmap, rustscan, arjun, dalfox, subzy, waymore, puredns, alterx, dnsx, asnmap, mapcidr) were installed on this machine when the skill was written, so check and install the ones a review needs before relying on them.
 
