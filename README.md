@@ -20,7 +20,7 @@ Smart-contract bounties on Immunefi. Read the program and scope, exclude known i
 
 Web bounties on Immunefi, HackerOne, and Bugcrowd. Map the scope passively, enumerate subdomains and ports, probe live hosts, mine JavaScript, fuzz inputs, and report a confirmed vulnerability with a PoC. Stays in scope and never runs heavy automated traffic against a live site.
 
-The web method comes from the [Bug-Bounty-Methodology](https://github.com/Maniesh-Neupane/Bug-Bounty-Methodology) recon guide (Manish Neupane).
+The web method comes from the [Bug-Bounty-Methodology](https://github.com/Maniesh-Neupane/Bug-Bounty-Methodology) recon guide (Manish Neupane). The hunt playbooks, payloads, and HackerOne cases come from [src-hunter](https://github.com/MyuriKanao/src-hunter-skill) (MyuriKanao): 19 attack playbooks, 305 structured payloads, 263 WAF/EDR bypasses, and 2,887 disclosed HackerOne reports.
 
 ## Rules that never bend
 
