@@ -1,0 +1,5 @@
+name: "js-secrets-extraction"
+title: "JS Secrets Extraction"
+description: "Analyze JS bundles and source maps for hardcoded secrets, API keys, JWTs, and internal endpoints."
+category: "Work and knowledge"
+include_in_prompt: false

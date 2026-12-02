@@ -1,0 +1,5 @@
+name: "bug-chaining"
+title: "Bug Chaining"
+description: "Turn a low or medium finding into a Critical by chaining it with other bugs: a 10-question chain filter, 15 proven chain patterns with payout data, escalation ladders per vuln class, and CVSS chain multipliers. Use when a finding alone is too weak to report."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "report-writing"
+title: "Report Writing"
+description: "Bug bounty report writing for H1, Bugcrowd, Intigriti, and Immunefi, with templates, impact-first writing, and CVSS scoring."
+category: "Work and knowledge"
+include_in_prompt: false

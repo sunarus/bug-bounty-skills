@@ -1,0 +1,5 @@
+name: "evidence-hygiene"
+title: "Evidence Hygiene"
+description: "Evidence-capture and PoC-redaction discipline for bug-bounty submissions, covering cookie redaction, PII masking, and HAR sanitization."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "subdomain-enumeration"
+title: "Subdomain Enumeration"
+description: "Map subdomains via crt.sh and subfinder at recon kickoff."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "web3-audit"
+title: "Web3 Smart Contract Audit"
+description: "Audit a DeFi smart contract against 10 bug classes with grep patterns and real paid examples, score whether the target is worth hunting, and prove a bug with a Foundry PoC. For Solidity contracts on Immunefi and other bounties."
+category: "Work and knowledge"
+include_in_prompt: false

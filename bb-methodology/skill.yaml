@@ -1,0 +1,5 @@
+name: "bb-methodology"
+title: "Bug Bounty Methodology"
+description: "Master orchestrator for bug bounty hunting sessions combining the 5-phase workflow with a critical-thinking framework."
+category: "Work and knowledge"
+include_in_prompt: false

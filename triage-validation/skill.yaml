@@ -1,0 +1,5 @@
+name: "triage-validation"
+title: "Triage Validation"
+description: "Finding validation before writing any report, with the 7-Question Gate, pre-submission gates, and severity guide."
+category: "Work and knowledge"
+include_in_prompt: false

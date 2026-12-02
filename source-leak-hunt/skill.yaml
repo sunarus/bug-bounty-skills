@@ -1,0 +1,5 @@
+name: "source-leak-hunt"
+title: "Source Leak Hunt"
+description: "Mass-scan live hosts for exposed sensitive files (.env, .git, wp-config backups, logs, dumps, phpinfo) with content-based verification."
+category: "Work and knowledge"
+include_in_prompt: false

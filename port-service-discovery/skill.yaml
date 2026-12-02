@@ -1,0 +1,5 @@
+name: "port-service-discovery"
+title: "Port and Service Discovery"
+description: "Nmap scan for MySQL, Redis, FTP, SSH, internal API services."
+category: "Work and knowledge"
+include_in_prompt: false
