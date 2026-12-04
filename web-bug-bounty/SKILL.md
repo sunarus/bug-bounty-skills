@@ -8,6 +8,8 @@
 
 - Note the testing limits, since heavy automated traffic, denial of service, and social engineering break program rules.
 
+- Read `references/msrc/` first when the target is Microsoft. It holds the program list, the rules of engagement, and the report requirements in your own words, with the source URLs and the fetch date.
+
 - Read the audit reports and the known issues when the program links them, since a reported finding earns no reward.
 
 ## Map the scope passively
@@ -62,15 +64,15 @@
 
 ## Hunt with playbooks
 
-- When testing a specific vulnerability class, read its playbook first in the src-hunter playbooks at https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/playbooks before sending any payload.
+- When testing a specific vulnerability class, read its playbook first in `https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/playbooks` before sending any payload.
 
 - Start with the highest priority playbooks (unauth-access, rce, file-upload, and path-traversal), then info-disclosure, logic-flaws, arbitrary-x-authz, oauth-saml-jwt, sqli, and ssrf-cache-host.
 
-- Take payloads only from the src-hunter payloader at https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/payloader (by-category and waf-bypass.md), never from memory.
+- Take payloads only from `https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/payloader` (by-category and waf-bypass.md), never from memory.
 
-- Cite HackerOne cases only from the src-hunter case files at https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/h1-reports/by-weakness, with the file path, never from memory.
+- Cite HackerOne cases only from `https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/h1-reports/by-weakness`, with the file path, never from memory.
 
-- Use the report template in the src-hunter templates at https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/templates when drafting the report.
+- Use the report template in `https://github.com/MyuriKanao/src-hunter-skill/tree/main/references/templates` when drafting the report.
 
 - Follow the red lines at the end of each playbook (sample control, own accounts only, no real side effects, no leftover artifacts).
 
@@ -96,7 +98,11 @@
 
 - The playbooks and payloads in this skill come from `https://github.com/MyuriKanao/src-hunter-skill`, cloned on 2 December 2026.
 
-- None of the recon tools named here (subfinder, amass, nuclei, ffuf, katana, httpx, naabu, nmap, rustscan, arjun, dalfox, subzy, waymore, puredns, alterx, dnsx, asnmap, mapcidr) were installed on this machine when the skill was written, so check and install the ones a review needs before relying on them.
+- Tools installed and verified 4 December 2026: Go 1.27.4 (`~/workspace/go/go/bin`); Go tools in `~/go/bin` — subfinder v2.17.0, httpx v1.13.0, nuclei v3.11.1, katana v1.9.0, ffuf 2.1.0-dev, naabu, dnsx, alterx v0.1.0, mapcidr, asnmap v1.2.0, amass v4.2.0, puredns v2.1.1, dalfox, gf, gitleaks; pip tools in `~/workspace/recon-venv/bin` — arjun, waymore, mitmproxy; wordlists in `~/workspace/SecLists`.
+
+- Nuclei templates v10.5.4 are installed in `~/nuclei-templates/` (14,965 templates, 85M), updated 4 December 2026 after the user approved it.
+
+- Still missing: subzy, trufflehog, rustscan, findomain — and nmap (was 7.94SVN via apt, wiped by a VM restart; apt packages do not survive). Install those before relying on them.
 
 ## Available connectors
 
@@ -111,6 +117,10 @@
 - [HackerOne](https://www.hackerone.com/) for finding bug bounty programs and reading their rules, rewards, and scope.
 
 - [Bugcrowd](https://bugcrowd.com/) for finding bug bounty programs and reading their rules, rewards, and scope.
+
+- [MSRC bounty programs](https://www.microsoft.com/en-us/msrc/bounty) for finding Microsoft bounty programs and reading their rules, rewards, and scope.
+
+- [MSRC Researcher Portal](https://msrc.microsoft.com/create-report) for submitting vulnerability reports to Microsoft.
 
 - [crt.sh](https://crt.sh/) for certificate data that reveals subdomains passively.
 
